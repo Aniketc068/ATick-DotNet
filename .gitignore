@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+*.user
+
+# NuGet
+*.nupkg
+*.snupkg
+
+# IDE
+.vs/
+.idea/
+*.suo
+
+# documentation build output
+/docs/_build/
+
+# scratch
+*.bak
+
+# local-only test feed config
+examples/nuget.config

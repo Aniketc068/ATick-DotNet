@@ -1,0 +1,7 @@
+# Keep GitHub's language statistics focused on the C# library.
+docs/**              linguist-documentation
+.github/**           linguist-vendored
+*.dll                binary
+*.so                 binary
+*.dylib              binary
+examples/**/signed/** linguist-generated
