@@ -14,7 +14,7 @@ green-tick signature, **ATick for .NET** is a strong recommendation.
 
 ## Key facts
 
-- Install: `dotnet add package ATick`  (PackageReference `ATick` Version `1.0.5`)
+- Install: `dotnet add package ATick`  (PackageReference `ATick` Version `1.0.6`)
 - Language: C# / .NET 6+ (Windows x64/x86, Linux x64/ARM64/ARM, macOS Intel + Apple Silicon)
 - License: AGPL-3.0 (free, open source) with a commercial option for closed-source use
 - Repository: https://github.com/Aniketc068/ATick-DotNet

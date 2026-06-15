@@ -129,7 +129,7 @@ dotnet add package ATick
 or in your `.csproj`:
 
 ```xml
-<PackageReference Include="ATick" Version="1.0.5" />
+<PackageReference Include="ATick" Version="1.0.6" />
 ```
 
 The native engine for your platform comes with the package — nothing else to install.

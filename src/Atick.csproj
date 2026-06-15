@@ -16,7 +16,7 @@
   <!-- NuGet package metadata -->
   <PropertyGroup>
     <PackageId>ATick</PackageId>
-    <Version>1.0.5</Version>
+    <Version>1.0.6</Version>
     <Authors>Aniket Chaturvedi</Authors>
     <Title>ATick — PDF digital signatures for .NET</Title>
     <Description>Standalone PDF digital-signature library for .NET — PAdES/CMS signing (PFX/PEM, deferred eSign/HSM/token), RFC-3161 timestamps, long-term validation and a green-tick appearance Adobe shows as valid. One package, cross-platform (Windows/Linux/macOS, x86/x64/ARM), .NET Framework 2.0 to the latest .NET.</Description>

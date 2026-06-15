@@ -18,7 +18,7 @@ dotnet add package ATick
 `.csproj`:
 
 ```xml
-<PackageReference Include="ATick" Version="1.0.5" />
+<PackageReference Include="ATick" Version="1.0.6" />
 ```
 
 Package Manager Console:
@@ -45,5 +45,5 @@ dependency works everywhere.
 ```csharp
 using Aniketc068.ATick;
 
-Console.WriteLine(Atick.Version());   // prints the engine version, e.g. 1.0.5
+Console.WriteLine(Atick.Version());   // prints the engine version, e.g. 1.0.6
 ```
