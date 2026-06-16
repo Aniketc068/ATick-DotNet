@@ -10,7 +10,7 @@ byte[] pdf = File.ReadAllBytes("doc.pdf");
 byte[] pfx = File.ReadAllBytes("my.pfx");
 
 byte[] signed = Atick.SignPfx(pdf, pfx,
-    "{\"password\":\"••••\",\"cn\":\"Aniket Chaturvedi\",\"reason\":\"Approved\"," +
+    "{\"password\":\"••••\",\"cn\":\"Axonate Tech\",\"reason\":\"Approved\"," +
     "\"green_tick\":true,\"page\":1,\"rect\":[300,55,575,175]," +
     "\"pades\":true,\"timestamp\":true,\"ltv\":true}");   // PAdES-B-LT
 

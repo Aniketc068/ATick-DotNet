@@ -17,7 +17,7 @@
   <PropertyGroup>
     <PackageId>ATick</PackageId>
     <Version>1.0.6</Version>
-    <Authors>Aniket Chaturvedi</Authors>
+    <Authors>Axonate Tech</Authors>
     <Title>ATick — PDF digital signatures for .NET</Title>
     <Description>Standalone PDF digital-signature library for .NET — PAdES/CMS signing (PFX/PEM, deferred eSign/HSM/token), RFC-3161 timestamps, long-term validation and a green-tick appearance Adobe shows as valid. One package, cross-platform (Windows/Linux/macOS, x86/x64/ARM), .NET Framework 2.0 to the latest .NET.</Description>
     <PackageProjectUrl>https://github.com/Aniketc068/ATick-DotNet</PackageProjectUrl>
@@ -27,7 +27,7 @@
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageIcon>icon.png</PackageIcon>
     <PackageTags>pdf;digital-signature;pades;esign;sign-pdf;ltv;timestamp;cms;pkcs7</PackageTags>
-    <Copyright>Copyright (c) 2026 Aniket Chaturvedi</Copyright>
+    <Copyright>Copyright (c) 2026 Axonate Tech</Copyright>
   </PropertyGroup>
 
   <!-- reference assemblies so the old .NET Framework targets build on any SDK / OS -->

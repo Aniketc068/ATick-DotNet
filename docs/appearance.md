@@ -12,7 +12,7 @@ byte[] pdf = File.ReadAllBytes("doc.pdf");
 byte[] pfx = File.ReadAllBytes("my.pfx");
 
 byte[] signed = Atick.SignPfx(pdf, pfx,
-    "{\"cn\":\"Aniket Chaturvedi\","   // common name (shown bold after "Digitally Signed by:")
+    "{\"cn\":\"Axonate Tech\","   // common name (shown bold after "Digitally Signed by:")
   + "\"org\":\"Acme Corp\","            // organisation line
   + "\"reason\":\"Approved\","          // "Reason: …"
   + "\"location\":\"New Delhi\","       // "Location: …"
@@ -160,7 +160,7 @@ Use `mark_scale` to resize the mark relative to the appearance box.
 
 ```csharp
 Atick.SignPfx(pdf, pfx,
-    "{\"cn\":\"Aniket Chaturvedi\",\"dn\":\"CN=Aniket Chaturvedi, O=Personal, C=IN\"}");
+    "{\"cn\":\"Axonate Tech\",\"dn\":\"CN=Axonate Tech, O=Personal, C=IN\"}");
 ```
 
 The DN is shown directly under the "Digitally Signed by:" line.
@@ -173,7 +173,7 @@ source, escape each line break as `\\n`:
 
 ```csharp
 Atick.SignPfx(pdf, pfx,
-    "{\"body\":\"*APPROVED*\\nReviewed by: *Aniket Chaturvedi*\\nThis document is *legally binding*.\"}");
+    "{\"body\":\"*APPROVED*\\nReviewed by: *Axonate Tech*\\nThis document is *legally binding*.\"}");
 ```
 
 ```{note}
